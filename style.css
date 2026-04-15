@@ -1,0 +1,23 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #a04b4e);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+button {
+  background-color: #440a0a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+}
